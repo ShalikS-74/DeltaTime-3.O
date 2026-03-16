@@ -1,0 +1,77 @@
+[gd_scene load_steps=2 format=3 uid="uid://scramblepanel"]
+[ext_resource type="Script" path="res://scripts/ScramblePuzzle.gd" id="1"]
+
+[node name="ScramblePanel" type="CanvasLayer"]
+script = ExtResource("1")
+layer = 8
+
+[node name="Panel" type="Panel" parent="."]
+anchor_left = 0.15
+anchor_top = 0.1
+anchor_right = 0.85
+anchor_bottom = 0.85
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 16.0
+offset_right = -20.0
+offset_bottom = -16.0
+theme_override_constants/separation = 14
+
+[node name="TitleLbl" type="Label" parent="Panel/VBox"]
+text = "Ghost Name"
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+
+[node name="HintLbl" type="Label" parent="Panel/VBox"]
+text = "Hint text"
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.78, 0.78, 0.52, 1)
+autowrap_mode = 3
+horizontal_alignment = 1
+
+[node name="PuzzleTitle" type="Label" parent="Panel/VBox"]
+text = "── Unscramble the word ──"
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.55, 0.55, 0.65, 1)
+horizontal_alignment = 1
+
+mouse_filter = 2
+[node name="ScrambleRow" type="HBoxContainer" parent="Panel/VBox"]
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="ArrowLbl" type="Label" parent="Panel/VBox"]
+text = "▼  place letters below  ▼"
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.5, 0.5, 0.6, 1)
+horizontal_alignment = 1
+
+mouse_filter = 2
+[node name="AnswerRow" type="HBoxContainer" parent="Panel/VBox"]
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="FeedbackLbl" type="Label" parent="Panel/VBox"]
+text = ""
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 22)
+
+mouse_filter = 2
+[node name="BtnRow" type="HBoxContainer" parent="Panel/VBox"]
+alignment = 1
+theme_override_constants/separation = 20
+
+[node name="CheckBtn" type="Button" parent="Panel/VBox/BtnRow"]
+text = "✓  Check Answer"
+custom_minimum_size = Vector2(160, 36)
+theme_override_font_sizes/font_size = 13
+
+[node name="CloseBtn" type="Button" parent="Panel/VBox/BtnRow"]
+text = "✕  Close"
+custom_minimum_size = Vector2(90, 36)
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.6, 0.6, 0.6, 1)

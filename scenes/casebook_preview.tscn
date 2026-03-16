@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://casebookpreview"]
+
+[ext_resource type="Script" path="res://scripts/CasebookPreview.gd" id="1"]
+
+[node name="CasebookPreview" type="CanvasLayer"]
+script = ExtResource("1")
+layer = 10
